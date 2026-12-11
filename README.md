@@ -88,3 +88,4 @@ Website menggunakan PostgreSQL. DBeaver adalah aplikasi untuk melihat dan mengel
 - Upload foto dari perangkat belum dibuat; versi ini menggunakan pilihan foto yang sudah tersedia di folder `public/images`.
 - Integrasi pembayaran otomatis belum dibuat. Metode Transfer/COD/QRIS dicatat sebagai pilihan pembayaran, bukan memproses transaksi.
 - Sebelum digunakan untuk transaksi sungguhan, tambahkan validasi operasional, kebijakan privasi, ketentuan pengiriman, dan integrasi payment gateway.
+Preview deployment test - Sweetie Cakes
